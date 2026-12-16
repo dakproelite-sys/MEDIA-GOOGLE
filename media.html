@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAKPRO ÉLITE MÉDIAS — Offre &amp; Publication</title>
+  <meta name="description" content="Découvrez les produits, annonces et offres officielles de DAKPRO ÉLITE Marketplace.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- Balises Open Graph (mises à jour dynamiquement selon la publication) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DAKPRO ÉLITE MÉDIAS">
+  <meta property="og:title" id="ogTitle" content="DAKPRO ÉLITE MÉDIAS">
+  <meta property="og:description" id="ogDescription" content="Découvrez nos produits et annonces sur DAKPRO ÉLITE Marketplace.">
+  <meta property="og:image" id="ogImage" content="">
+  <meta property="og:url" id="ogUrl" content="">
+
+  <!-- Données structurées JSON-LD (injectées dynamiquement) -->
+  <script type="application/ld+json" id="dynamicJsonLd">{}</script>
+
+  <style>
+    :root {
+      --bg-main: #09090d;
+      --bg-card: #14141d;
+      --bg-panel: #101017;
+      --border: #282838;
+      --gold: #ffcc00;
+      --gold-dark: #e0b000;
+      --gold-soft: rgba(255, 204, 0, 0.14);
+      --text: #f5f5f8;
+      --muted: #a1a1b2;
+      --success: #22c55e;
+      --danger: #ef4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top center, #191726 0%, var(--bg-main) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* EN-TÊTE LUXE */
+    .topbar {
+      background: rgba(12, 12, 18, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 204, 0, 0.25);
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 90;
+    }
+
+    .brand {
+      font-weight: 900;
+      font-size: 16px;
+      color: var(--gold);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: 0.18s;
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 12.5px;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #ffd633 0%, var(--gold-dark) 100%);
+      color: #09090d;
+      box-shadow: 0 4px 16px rgba(255, 204, 0, 0.24);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    /* CONTENEUR PRINCIPAL */
+    .container {
+      max-width: 1080px;
+      width: 100%;
+      margin: 28px auto;
+      padding: 0 16px;
+      flex: 1;
+    }
+
+    .breadcrumb {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .breadcrumb a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .media-showcase {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+    }
+
+    @media (max-width: 840px) {
+      .media-showcase {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .media-visual {
+      background: #0d0d13;
+      border-right: 1px solid var(--border);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    @media (max-width: 840px) {
+      .media-visual {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+    }
+
+    .media-visual img {
+      width: 100%;
+      max-height: 460px;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #14141d;
+    }
+
+    .media-visual video {
+      width: 100%;
+      max-height: 360px;
+      border-radius: 12px;
+      background: #000;
+      border: 1px solid var(--border);
+    }
+
+    .media-details {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .badge-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .badge-gold {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(255, 204, 0, 0.4);
+    }
+
+    .badge-green {
+      background: rgba(34, 197, 94, 0.16);
+      color: #86efac;
+    }
+
+    .pub-title {
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.28;
+      color: var(--text);
+    }
+
+    .pub-price {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    .pub-desc {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #d4d4df;
+      white-space: pre-line;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .cta-zone {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .btn-cta-main {
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 15.5px;
+      border-radius: 12px;
+    }
+
+    .share-feedback {
+      font-size: 12px;
+      color: var(--success);
+      text-align: center;
+      min-height: 16px;
+    }
+
+    .meta-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ÉTAT CHARGEMENT & ERREUR */
+    .state-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    .state-box h2 {
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .state-box p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    /* SUGGESTIONS */
+    .related-section {
+      margin-top: 34px;
+    }
+
+    .related-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .related-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      transition: 0.18s;
+    }
+
+    .related-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .related-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      background: #101017;
+    }
+
+    .related-card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="catalogue-medias.html" class="brand">⚡ DAKPRO ÉLITE MÉDIAS</a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="catalogue-medias.html" class="btn btn-outline btn-sm">🗂️ Toutes les offres</a>
+      <a href="https://marketplace.acheteur.dakproelite.com" class="btn btn-gold btn-sm">🛍️ Accéder au Marketplace</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="https://marketplace.acheteur.dakproelite.com">DAKPRO ÉLITE</a>
+      <span>›</span>
+      <a href="catalogue-medias.html">Médias &amp; Offres</a>
+      <span>›</span>
+      <span id="crumbCurrent">Chargement...</span>
+    </nav>
+
+    <!-- ZONE DE CHARGEMENT -->
+    <div id="loadingState" class="state-box">
+      <h2>Chargement de la publication...</h2>
+      <p>Récupération des informations officielles depuis DAKPRO ÉLITE.</p>
+    </div>
+
+    <!-- ZONE PUBLICATION INTROUVABLE -->
+    <div id="notFoundState" class="state-box" style="display:none;">
+      <h2>Publication introuvable ou expirée</h2>
+      <p>Cette offre n'est plus disponible ou le lien est incomplet.</p>
+      <a href="catalogue-medias.html" class="btn btn-gold">Voir toutes les offres disponibles</a>
+    </div>
+
+    <!-- FICHE PUBLICATION COMPLÈTE -->
+    <article id="publicationContent" class="media-showcase" style="display:none;">
+      <div class="media-visual">
+        <img id="pubImage" src="" alt="" style="display:none;">
+        <video id="pubVideo" controls playsinline preload="metadata" style="display:none;"></video>
+      </div>
+
+      <div class="media-details">
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          <div class="badge-row">
+            <span class="badge badge-gold" id="pubTypeBadge">OFFRE OFFICIELLE</span>
+            <span class="badge badge-green" id="pubCategoryBadge" style="display:none;"></span>
+          </div>
+
+          <h1 class="pub-title" id="pubTitle">Titre du produit ou de l'annonce</h1>
+
+          <div class="pub-price" id="pubPrice" style="display:none;">0 FCFA</div>
+
+          <div class="pub-desc" id="pubDescription"></div>
+        </div>
+
+        <div class="cta-zone">
+          <a id="pubCtaButton" href="https://marketplace.acheteur.dakproelite.com" class="btn btn-gold btn-cta-main">
+            🛒 Acheter sur DAKPRO ÉLITE
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" onclick="partagerLien()">
+            🔗 Copier et partager ce lien
+          </button>
+          <div class="share-feedback" id="shareFeedback"></div>
+
+          <div class="meta-footer">
+            <span id="pubDateText">Publié sur DAKPRO ÉLITE MÉDIAS</span>
+            <span id="pubViewsText">0 vue(s)</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- AUTRES PUBLICATIONS RÉCENTES (MAILLAGE INTERNE GOOGLE) -->
+    <section class="related-section" id="relatedSection" style="display:none;">
+      <h2 class="related-title">Découvrir aussi sur DAKPRO ÉLITE MÉDIAS</h2>
+      <div class="related-grid" id="relatedGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 DAKPRO ÉLITE — Plateforme officielle &amp; Catalogue Médias •
+    <a href="https://marketplace.acheteur.dakproelite.com" style="color:var(--gold); text-decoration:none;">marketplace.acheteur.dakproelite.com</a>
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+    import { getDatabase, ref, get, update } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDR7INHKaazaqZt-xIcjk10JFiy58uXKO8",
+      authDomain: "dakproelite.firebaseapp.com",
+      databaseURL: "https://dakproelite-default-rtdb.firebaseio.com",
+      projectId: "dakproelite",
+      storageBucket: "dakproelite.firebasestorage.app",
+      messagingSenderId: "580591769206",
+      appId: "1:580591769206:web:4f67f8aadbf3d051087157"
+    };
+
+    const DEFAULT_MARKETPLACE_URL = "https://marketplace.acheteur.dakproelite.com";
+    const app = initializeApp(firebaseConfig);
+    const db = getDatabase(app);
+
+    let viewRecordedForId = "";
+    let clickRecordedForId = "";
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function extraireIdPublication() {
+      const params = new URLSearchParams(window.location.search);
+      const queryId = params.get("id");
+      if (queryId) return queryId.trim();
+
+      const segments = window.location.pathname.split("/").filter(Boolean);
+      const mediaIdx = segments.indexOf("media");
+      if (mediaIdx !== -1 && segments[mediaIdx + 1]) {
+        return decodeURIComponent(segments[mediaIdx + 1]).trim();
+      }
+      return "";
+    }
+
+    function libelleType(type) {
+      if (type === "produit_publicitaire") return "Produit Publicitaire";
+      if (type === "annonce") return "Annonce Commerciale";
+      if (type === "publicite") return "Publicité Officielle";
+      return "Publication DAKPRO ÉLITE";
+    }
+
+    function mettreAJourSeoEtJsonLd(pub, pubId) {
+      const titre = pub.titre || "DAKPRO ÉLITE MÉDIAS";
+      const desc = (pub.description || "").slice(0, 160) || "Découvrez cette offre sur DAKPRO ÉLITE Marketplace.";
+      const image = pub.image || "";
+      const pageUrl = window.location.href;
+
+      document.title = `${titre} | DAKPRO ÉLITE MÉDIAS`;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", desc);
+
+      document.getElementById("ogTitle").setAttribute("content", titre);
+      document.getElementById("ogDescription").setAttribute("content", desc);
+      document.getElementById("ogImage").setAttribute("content", image);
+      document.getElementById("ogUrl").setAttribute("content", pageUrl);
+
+      const isProduct = pub.type === "produit_publicitaire" && Number(pub.prix) > 0;
+      const schema = isProduct
+        ? {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": titre,
+            "description": pub.description || desc,
+            "image": image ? [image] : [],
+            "sku": pub.sourceProductId || pubId,
+            "brand": {
+              "@type": "Brand",
+              "name": "DAKPRO ÉLITE"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": pub.lienDestination || DEFAULT_MARKETPLACE_URL,
+              "priceCurrency": "XOF",
+              "price": Number(pub.prix),
+              "availability": "https://schema.org/InStock"
+            }
+          }
+        : {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": titre,
+            "description": pub.description || desc,
+            "image": image ? [image] : [],
+            "datePublished": new Date(pub.createdAt || Date.now()).toISOString(),
+            "publisher": {
+              "@type": "Organization",
+              "name": "DAKPRO ÉLITE"
+            }
+          };
+
+      document.getElementById("dynamicJsonLd").textContent = JSON.stringify(schema);
+    }
+
+    async function enregistrerVueEtClic(pubId, pubTitre, destinationUrl) {
+      const statRef = ref(db, `dakpro_elite_medias/statistiques/${pubId}`);
+      let vuesActuelles = 0;
+      let clicsActuels = 0;
+
+      try {
+        const snap = await get(statRef);
+        if (snap.exists()) {
+          vuesActuelles = Number(snap.val().vues || 0);
+          clicsActuels = Number(snap.val().clics || 0);
+        }
+        if (viewRecordedForId !== pubId) {
+          vuesActuelles += 1;
+          viewRecordedForId = pubId;
+          await update(statRef, {
+            titre: pubTitre,
+            vues: vuesActuelles,
+            clics: clicsActuels,
+            updatedAt: Date.now()
+          });
+        }
+      } catch (e) {
+        console.warn("Statistiques en lecture seule :", e);
+      }
+
+      document.getElementById("pubViewsText").innerText = `${vuesActuelles.toLocaleString("fr-FR")} vue(s)`;
+
+      const ctaBtn = document.getElementById("pubCtaButton");
+      ctaBtn.href = destinationUrl;
+      ctaBtn.addEventListener("click", async () => {
+        if (clickRecordedForId === pubId) return;
+        clickRecordedForId = pubId;
+        try {
+          await update(statRef, {
+            titre: pubTitre,
+            vues: vuesActuelles,
+            clics: clicsActuels + 1,
+            updatedAt: Date.now()
+          });
+        } catch (e) {
+          // Ne jamais bloquer la redirection vers le Marketplace
+        }
+      });
+    }
+
+    async function recupererPubParId(pubId) {
+      const paths = [
+        `dakpro_elite_medias/publications/${pubId}`,
+        `dakpro_elite_medias/publicites/${pubId}`,
+        `dakpro_elite_medias/annonces/${pubId}`,
+        `dakpro_elite_medias/produits_publicitaires/${pubId}`
+      ];
+      for (const path of paths) {
+        const snap = await get(ref(db, path));
+        if (snap.exists()) {
+          return { id: pubId, ...snap.val() };
+        }
+      }
+      return null;
+    }
+
+    async function chargerPublication() {
+      const pubId = extraireIdPublication();
+      const loadingEl = document.getElementById("loadingState");
+      const notFoundEl = document.getElementById("notFoundState");
+      const contentEl = document.getElementById("publicationContent");
+
+      if (!pubId) {
+        loadingEl.style.display = "none";
+        notFoundEl.style.display = "block";
+        return;
+      }
+
+      try {
+        const pub = await recupererPubParId(pubId);
+        if (!pub || pub.actif === false || pub.statut === "masque") {
+          loadingEl.style.display = "none";
+          notFoundEl.style.display = "block";
+          return;
+        }
+
+        const titre = pub.titre || "Publication DAKPRO ÉLITE";
+        const destinationUrl = pub.lienDestination || DEFAULT_MARKETPLACE_URL;
+
+        document.getElementById("crumbCurrent").innerText = titre;
+        document.getElementById("pubTitle").innerText = titre;
+        document.getElementById("pubTypeBadge").innerText = libelleType(pub.type);
+
+        const catLabel = pub.categorie || pub.categoriePub || "";
+        if (catLabel) {
+          const catEl = document.getElementById("pubCategoryBadge");
+          catEl.innerText = catLabel;
+          catEl.style.display = "inline-block";
+        }
+
+        if (Number(pub.prix) > 0) {
+          const priceEl = document.getElementById("pubPrice");
+          priceEl.innerText = `${Number(pub.prix).toLocaleString("fr-FR")} ${pub.devise || "FCFA"}`;
+          priceEl.style.display = "block";
+        }
+
+        document.getElementById("pubDescription").innerText =
+          pub.description || "Offre disponible immédiatement sur la boutique officielle DAKPRO ÉLITE.";
+
+        const ctaBtn = document.getElementById("pubCtaButton");
+        ctaBtn.innerText = `🛒 ${pub.ctaLabel || "Acheter maintenant"}`;
+
+        if (pub.image && String(pub.image).trim()) {
+          const imgEl = document.getElementById("pubImage");
+          imgEl.src = pub.image;
+          imgEl.alt = titre;
+          imgEl.style.display = "block";
+          imgEl.onerror = () => {
+            imgEl.style.display = "none";
+          };
+        }
+
+        if (pub.video && String(pub.video).trim()) {
+          const vidEl = document.getElementById("pubVideo");
+          vidEl.src = pub.video;
+          vidEl.style.display = "block";
+        }
+
+        if (pub.datePublication || pub.createdAt) {
+          const dateStr = pub.datePublication || new Date(pub.createdAt).toLocaleDateString("fr-FR");
+          document.getElementById("pubDateText").innerText = `Publié le ${dateStr}`;
+        }
+
+        mettreAJourSeoEtJsonLd(pub, pubId);
+
+        loadingEl.style.display = "none";
+        contentEl.style.display = "grid";
+
+        await enregistrerVueEtClic(pubId, titre, destinationUrl);
+        chargerSuggestions(pubId);
+      } catch (err) {
+        console.error(err);
+        loadingEl.style.display = "none";
+        notFoundEl.style.display = "block";
+      }
+    }
+
+    async function chargerSuggestions(excludeId) {
+      try {
+        const snap = await get(ref(db, "dakpro_elite_medias/publications"));
+        if (!snap.exists()) return;
+
+        const items = Object.entries(snap.val())
+          .map(([id, val]) => ({ id, ...val }))
+          .filter(x => x.id !== excludeId && x.actif !== false)
+          .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
+          .slice(0, 4);
+
+        if (!items.length) return;
+
+        const grid = document.getElementById("relatedGrid");
+        grid.innerHTML = items.map(item => `
+          <a href="media.html?id=${encodeURIComponent(item.id)}" class="related-card">
+            ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.titre || "")}" onerror="this.style.display='none'">` : `<div style="height:150px; background:#101017;"></div>`}
+            <div class="related-card-body">
+              <div style="font-size:11px; color:var(--gold); font-weight:800;">${escapeHtml(libelleType(item.type))}</div>
+              <div style="font-size:13.5px; font-weight:700;">${escapeHtml(item.titre || "Offre DAKPRO ÉLITE")}</div>
+              ${Number(item.prix) > 0 ? `<div style="font-size:13px; font-weight:800; color:var(--gold);">${Number(item.prix).toLocaleString("fr-FR")} FCFA</div>` : ""}
+            </div>
+          </a>
+        `).join("");
+
+        document.getElementById("relatedSection").style.display = "block";
+      } catch (e) {
+        console.warn(e);
+      }
+    }
+
+    window.partagerLien = async function () {
+      const feedback = document.getElementById("shareFeedback");
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        if (feedback) feedback.textContent = "✅ Lien copié dans le presse-papiers !";
+      } catch (e) {
+        if (feedback) feedback.textContent = "";
+        prompt("Copiez ce lien :", window.location.href);
+      }
+    };
+
+    chargerPublication();
+  </script>
+</body>
+</html>

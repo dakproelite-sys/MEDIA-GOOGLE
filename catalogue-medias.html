@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAKPRO ÉLITE MÉDIAS — Catalogue Officiel des Offres, Annonces &amp; Publicités</title>
+  <meta name="description" content="Découvrez tous les produits publicitaires, annonces officielles et publicités DAKPRO ÉLITE Marketplace.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DAKPRO ÉLITE MÉDIAS">
+  <meta property="og:title" content="DAKPRO ÉLITE MÉDIAS — Catalogue Officiel">
+  <meta property="og:description" content="Produits publicitaires, annonces commerciales et publicités DAKPRO ÉLITE.">
+  <meta property="og:url" content="https://marketplace.acheteur.dakproelite.com/catalogue-medias.html">
+
+  <style>
+    :root {
+      --bg-main: #09090d;
+      --bg-card: #14141d;
+      --bg-panel: #101017;
+      --bg-input: #0b0b10;
+      --border: #282838;
+      --gold: #ffcc00;
+      --gold-dark: #e0b000;
+      --gold-soft: rgba(255, 204, 0, 0.14);
+      --text: #f5f5f8;
+      --muted: #a1a1b2;
+      --success: #22c55e;
+      --blue: #3b82f6;
+      --purple: #a855f7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top center, #191726 0%, var(--bg-main) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      background: rgba(12, 12, 18, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 204, 0, 0.25);
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 90;
+    }
+
+    .brand {
+      font-weight: 900;
+      font-size: 16px;
+      color: var(--gold);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 15px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      transition: 0.18s;
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 12px;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #ffd633 0%, var(--gold-dark) 100%);
+      color: #09090d;
+      box-shadow: 0 4px 16px rgba(255, 204, 0, 0.22);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1240px;
+      width: 100%;
+      margin: 26px auto;
+      padding: 0 16px;
+      flex: 1;
+    }
+
+    .hero-banner {
+      background: linear-gradient(135deg, rgba(255, 204, 0, 0.12), rgba(20, 20, 29, 0.95));
+      border: 1px solid rgba(255, 204, 0, 0.35);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hero-title {
+      font-size: 23px;
+      font-weight: 900;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .hero-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    .filters-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 13px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.16s;
+    }
+
+    .tab-btn.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .search-input {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 13px;
+      border-radius: 9px;
+      font-size: 13px;
+      min-width: 240px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 18px;
+    }
+
+    .pub-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: 0.18s;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+    }
+
+    .pub-card:hover {
+      border-color: rgba(255, 204, 0, 0.65);
+      transform: translateY(-3px);
+    }
+
+    .pub-media-wrap {
+      position: relative;
+      background: #0d0d13;
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pub-media-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pub-media-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: #000;
+    }
+
+    .media-placeholder {
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .pub-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .badge {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .b-gold { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(255, 204, 0, 0.4); }
+    .b-blue { background: rgba(59, 130, 246, 0.16); color: #93c5fd; }
+    .b-purple { background: rgba(168, 85, 247, 0.16); color: #d8b4fe; }
+    .b-green { background: rgba(34, 197, 94, 0.16); color: #86efac; }
+
+    .pub-card-title {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .pub-card-price {
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    .pub-card-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .pub-card-actions {
+      padding: 0 16px 16px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .state-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="catalogue-medias.html" class="brand">⚡ DAKPRO ÉLITE MÉDIAS</a>
+    <nav class="nav-links">
+      <a href="Dakpro-elite-medias.html" class="btn btn-outline btn-sm">🎛️ Centre Médias</a>
+      <a href="https://marketplace.acheteur.dakproelite.com" class="btn btn-gold btn-sm">🛍️ Marketplace Acheteur</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <div>
+        <h1 class="hero-title">Catalogue Officiel — Offres, Annonces &amp; Publicités</h1>
+        <p class="hero-sub">
+          Retrouvez toutes les publications actives de DAKPRO ÉLITE : produits publicitaires, annonces commerciales et campagnes mises en avant vers le Marketplace.
+        </p>
+      </div>
+      <div class="badge b-green" id="catalogCounter">0 publication(s)</div>
+    </section>
+
+    <div class="filters-bar">
+      <div class="filter-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-filter="all" onclick="changerFiltre('all', this)">Tout afficher</button>
+        <button type="button" class="tab-btn" data-filter="produit_publicitaire" onclick="changerFiltre('produit_publicitaire', this)">🏷️ Produits publicitaires</button>
+        <button type="button" class="tab-btn" data-filter="annonce" onclick="changerFiltre('annonce', this)">📢 Annonces</button>
+        <button type="button" class="tab-btn" data-filter="publicite" onclick="changerFiltre('publicite', this)">🎯 Publicités</button>
+      </div>
+      <input type="search" id="searchInput" class="search-input" placeholder="Rechercher une offre ou annonce..." oninput="rendreCatalogue()">
+    </div>
+
+    <div id="catalogGrid" class="catalog-grid">
+      <div class="state-box" style="grid-column: 1 / -1;">Chargement des publications DAKPRO ÉLITE...</div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 DAKPRO ÉLITE — Catalogue Médias Officiel •
+    <a href="https://marketplace.acheteur.dakproelite.com" style="color:var(--gold); text-decoration:none;">marketplace.acheteur.dakproelite.com</a>
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+    import { getDatabase, ref, onValue, get, update } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDR7INHKaazaqZt-xIcjk10JFiy58uXKO8",
+      authDomain: "dakproelite.firebaseapp.com",
+      databaseURL: "https://dakproelite-default-rtdb.firebaseio.com",
+      projectId: "dakproelite",
+      storageBucket: "dakproelite.firebasestorage.app",
+      messagingSenderId: "580591769206",
+      appId: "1:580591769206:web:4f67f8aadbf3d051087157"
+    };
+
+    const DEFAULT_MARKETPLACE_URL = "https://marketplace.acheteur.dakproelite.com";
+    const app = initializeApp(firebaseConfig);
+    const db = getDatabase(app);
+
+    let publicationsMap = new Map();
+    let activeFilter = "all";
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function escapeJsAttr(value) {
+      return String(value ?? "")
+        .replace(/\\/g, "\\\\")
+        .replace(/'/g, "\\'")
+        .replace(/"/g, "&quot;");
+    }
+
+    function badgeInfo(type) {
+      if (type === "produit_publicitaire") return { label: "Produit Publicitaire", cls: "b-gold" };
+      if (type === "annonce") return { label: "Annonce", cls: "b-blue" };
+      if (type === "publicite") return { label: "Publicité", cls: "b-purple" };
+      return { label: "Publication", cls: "b-green" };
+    }
+
+    function upsertSnapshot(snap, defaultType = "") {
+      if (!snap || !snap.exists()) return;
+      Object.entries(snap.val()).forEach(([id, val]) => {
+        if (!val || typeof val !== "object") return;
+        const existing = publicationsMap.get(id) || {};
+        publicationsMap.set(id, {
+          ...existing,
+          ...val,
+          id,
+          type: val.type || existing.type || defaultType || "publication"
+        });
+      });
+    }
+
+    function pruneMissingKeys(snap, knownIdsSet) {
+      if (!snap || !snap.exists()) return;
+      const currentKeys = new Set(Object.keys(snap.val()));
+      knownIdsSet.forEach(id => {
+        if (!currentKeys.has(id)) {
+          publicationsMap.delete(id);
+        }
+      });
+    }
+
+    const mainPubIds = new Set();
+    onValue(ref(db, "dakpro_elite_medias/publications"), (snap) => {
+      pruneMissingKeys(snap, mainPubIds);
+      mainPubIds.clear();
+      if (snap.exists()) {
+        Object.keys(snap.val()).forEach(k => mainPubIds.add(k));
+      }
+      upsertSnapshot(snap);
+      rendreCatalogue();
+    });
+
+    onValue(ref(db, "dakpro_elite_medias/annonces"), (snap) => {
+      upsertSnapshot(snap, "annonce");
+      rendreCatalogue();
+    });
+
+    onValue(ref(db, "dakpro_elite_medias/publicites"), (snap) => {
+      upsertSnapshot(snap, "publicite");
+      rendreCatalogue();
+    });
+
+    onValue(ref(db, "dakpro_elite_medias/produits_publicitaires"), (snap) => {
+      upsertSnapshot(snap, "produit_publicitaire");
+      rendreCatalogue();
+    });
+
+    window.changerFiltre = function (filterKey, btnEl) {
+      activeFilter = filterKey;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      rendreCatalogue();
+    };
+
+    window.tracerClicOffre = async function (pubId, titre) {
+      try {
+        const statRef = ref(db, `dakpro_elite_medias/statistiques/${pubId}`);
+        const snap = await get(statRef);
+        const cur = snap.exists() ? snap.val() : { vues: 0, clics: 0 };
+        await update(statRef, {
+          titre: titre || pubId,
+          vues: Number(cur.vues || 0),
+          clics: Number(cur.clics || 0) + 1,
+          updatedAt: Date.now()
+        });
+      } catch (_) {}
+    };
+
+    window.rendreCatalogue = function () {
+      const grid = document.getElementById("catalogGrid");
+      const counter = document.getElementById("catalogCounter");
+      const q = (document.getElementById("searchInput")?.value || "").trim().toLowerCase();
+
+      const allItems = Array.from(publicationsMap.values())
+        .filter(item => item.actif !== false && item.statut !== "masque" && item.statut !== "en_attente")
+        .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+
+      const filtered = allItems.filter(item => {
+        const matchType = activeFilter === "all" || item.type === activeFilter;
+        const haystack = `${item.titre || ""} ${item.description || ""} ${item.categorie || ""} ${item.categoriePub || ""}`.toLowerCase();
+        const matchSearch = !q || haystack.includes(q);
+        return matchType && matchSearch;
+      });
+
+      if (counter) {
+        counter.textContent = `${filtered.length} publication(s) visible(s)`;
+      }
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="state-box" style="grid-column: 1 / -1;">Aucune publication active ne correspond à votre sélection.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const b = badgeInfo(item.type);
+        const dest = item.lienDestination || DEFAULT_MARKETPLACE_URL;
+        const detailHref = `media.html?id=${encodeURIComponent(item.id)}`;
+        const hasImg = Boolean(item.image && String(item.image).trim());
+        const hasVid = Boolean(item.video && String(item.video).trim());
+
+        let mediaHtml = `<div class="media-placeholder">DAKPRO ÉLITE MÉDIAS</div>`;
+        if (hasVid && item.format === "video") {
+          mediaHtml = `<video src="${escapeHtml(item.video)}" controls muted playsinline preload="metadata"></video>`;
+        } else if (hasImg) {
+          mediaHtml = `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.titre || "")}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\\'media-placeholder\\'>Visuel indisponible</div>'">`;
+        } else if (hasVid) {
+          mediaHtml = `<video src="${escapeHtml(item.video)}" controls muted playsinline preload="metadata"></video>`;
+        }
+
+        const priceHtml = Number(item.prix) > 0
+          ? `<div class="pub-card-price">${Number(item.prix).toLocaleString("fr-FR")} ${escapeHtml(item.devise || "FCFA")}</div>`
+          : "";
+
+        return `
+          <article class="pub-card">
+            <div class="pub-media-wrap">${mediaHtml}</div>
+            <div class="pub-body">
+              <div class="badge-row">
+                <span class="badge ${b.cls}">${b.label}</span>
+                ${(item.categorie || item.categoriePub) ? `<span class="badge b-green">${escapeHtml(item.categorie || item.categoriePub)}</span>` : ""}
+              </div>
+              <h2 class="pub-card-title">${escapeHtml(item.titre || "Publication DAKPRO ÉLITE")}</h2>
+              ${priceHtml}
+              <p class="pub-card-desc">${escapeHtml(item.description || "")}</p>
+            </div>
+            <div class="pub-card-actions">
+              <a href="${escapeHtml(dest)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm" onclick="tracerClicOffre('${escapeJsAttr(item.id)}', '${escapeJsAttr(item.titre || "")}')">
+                ${escapeHtml(item.ctaLabel || "Découvrir")}
+              </a>
+              <a href="${detailHref}" class="btn btn-outline btn-sm">Fiche</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    };
+  </script>
+</body>
+</html>

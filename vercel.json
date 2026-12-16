@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/sitemap-medias.xml",
+      "destination": "/api/sitemap-medias"
+    },
+    {
+      "source": "/media/:id",
+      "destination": "/media.html"
+    },
+    {
+      "source": "/media",
+      "destination": "/media.html"
+    }
+  ]
+}
